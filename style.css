@@ -1,0 +1,129 @@
+/*configuracion general*/
+/* Configuración de la Tarjeta */
+/* --- Fondo Animado Pro --- */
+/* --- Fondo Delicado y Elegante --- */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    color: #4a4a4a;
+    /* Fondo degradado suave (Pink Pastel a Lavender) */
+    background: linear-gradient(-45deg, #dbc3c5, #c67da3, #1a1537, #511436);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    overflow-x: hidden;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- Títulos Estilo "Lettering" --- */
+.main-title {
+    font-size: 3rem;
+    color: #be185d; /* Rosa fuerte pero elegante */
+    margin-bottom: 5px;
+    font-weight: 300;
+}
+
+.subtitle {
+    color: #9d174d;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+/* --- Tarjetas con Efecto Cristal --- */
+.card {
+    width: 280px;
+    height: 380px;
+    perspective: 1500px;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform-style: preserve-3d;
+}
+
+.card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 30px;
+    box-shadow: 0 8px 32px 0 rgba(190, 24, 93, 0.1); /* Sombra rosada muy tenue */
+    border: 2px solid rgba(255, 255, 255, 0.8);
+}
+
+.card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 28px;
+}
+
+/* --- Reverso con Frase --- */
+.card-back {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    transform: rotateY(180deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.card-back p {
+    font-size: 1.3rem;
+    color: #be185d;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+/* --- Decoración: Corazón Flotante --- */
+.heart {
+    font-size: 50px;
+    margin-top: 30px;
+    display: inline-block;
+    filter: drop-shadow(0 0 10px rgba(255, 182, 193, 0.8));
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-20px) scale(1.1); }
+}
+.btn-delicado {
+    background: #be185d;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-delicado:hover { transform: scale(1.1); box-shadow: 0 0 20px rgba(190, 24, 93, 0.4); }
+
+.hidden-content {
+    display: none; /* Se oculta al principio */
+    margin-top: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    line-height: 1.6;
+    color: #4a4a4a;
+}

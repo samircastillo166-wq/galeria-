@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>para alguien especial..</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Decoración de fondo -->
+<div style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1;">
+    <div style="position: absolute; top: 10%; left: 10%; font-size: 20px; opacity: 0.3;">✨</div>
+    <div style="position: absolute; top: 80%; left: 20%; font-size: 25px; opacity: 0.3;">🌸</div>
+    <div style="position: absolute; top: 40%; left: 85%; font-size: 18px; opacity: 0.3;">✨</div>
+    <div style="position: absolute; top: 70%; left: 75%; font-size: 22px; opacity: 0.3;">💖</div>
+</div>
+    <section class="hero">
+        <div class="content">
+            <h1>holaa nathalia ❤️</h1>
+            <p>hice esto para ti aun que no me conoces yo a ti si, quiero q seas especial para mi</p>
+
+        </div>
+    </section>
+<section class="gallery">
+    <h2 id="title-text">Toca las fotos para ver mis mensajes...</h2>
+    <div class="grid">
+    <!-- Tarjeta 1 -->
+    <div class="card">
+        <div class="card-inner">
+            <div class="card-front">
+                <img src="bonita.webp" alt="Foto 1">
+            </div>
+            <div class="card-back">
+                <!-- AQUÍ VA TU FRASE -->
+                <p>mi evento favorito del dia, verte aunque sea de lejos. ✨</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tarjeta 2 -->
+    <div class="card">
+        <div class="card-inner">
+            <div class="card-front">
+                <img src="crush.jpg" alt="Foto 2">
+            </div>
+            <div class="card-back">
+                <p>sometimes, just seeing you makes my day a little better. 😍</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tarjeta 3 -->
+    <div class="card">
+        <div class="card-inner">
+            <div class="card-front">
+                <img src="corazon.jpg" alt="Foto 3">
+            </div>
+            <div class="card-back">
+                <p>its funny how someone can catch your attention without saying a word
+            ! ❤️</p>
+            </div>
+        </div>
+    </div>
+</div>
+    <div class="secret-letter">
+    <button id="openLetter" class="btn-delicado">Leer mi carta para ti ✉️</button>
+    <div id="letterContent" class="hidden-content">
+        <p>Sé que puede parecer raro porque en realidad no nos hablamos para nada, pero quería animarme a escribir esto de forma sincera.
+
+No te conozco, y justamente por eso me da curiosidad hacerlo. A veces basta con notar a alguien para pensar que podría ser interesante, y eso fue lo que me pasó contigo. No es algo exagerado, solo una pequeña sensación de querer saber más.
+
+No tienes que responder si no quieres, lo entiendo totalmente. Solo quería intentar algo diferente y salir de la duda en vez de quedarme callado.
+
+Si algún día te dan ganas de hablar, aunque sea un poco, me gustaría. Y si no, igual te deseo lo mejor.</p>
+    </div>
+</div>
+
+    </div>
+</section>
+    
+    <footer class="massage">
+        <p>you probably dont notice me, but i notice you always..</p>
+            <div class="heart">❤️</div>
+        
+        <div class="heart">❤️</div>
+    </footer>
+<script>
+    document.getElementById('openLetter').onclick = function() {
+        var content = document.getElementById('letterContent');
+        if (content.style.display === "block") {
+            content.style.display = "none";
+        } else {
+            content.style.display = "block";
+        }
+    };
+</script>
+</body>
+</html>
